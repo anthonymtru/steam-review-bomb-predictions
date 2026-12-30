@@ -6,7 +6,7 @@ import hashlib, importlib, json, sys
 from pathlib import Path
 import numpy as np
 import pandas as pd
-from pages import DATA, FEATURES, REPO, table
+from pages import DATA, FEATURES, STUDY, table
 from views import READERS, instructions, viewer
 unseen = importlib.import_module("06_time_split").unseen
 
@@ -55,7 +55,7 @@ def collect(folder):
     if OUT.exists():
         raise SystemExit(f"{OUT.name} is already frozen. Predictions must not change after the fact.")
     df, _ = games()
-    bombs = pd.read_csv(REPO / "data/processed/bombs.csv", parse_dates=["month"])
+    bombs = pd.read_csv(STUDY / "bombs.csv", parse_dates=["month"])
     out = df[["name"]].copy()
     for r in READERS:
         ids, groups = split(df, r)

@@ -121,16 +121,7 @@ About 5% of games were bombed in each of 2025 and 2026, so expect roughly 20. Hi
 
 ## Run it
 
-Needs [uv](https://docs.astral.sh/uv/). The scripts read the original study's data, so put this repository inside it, in a folder
-called `predict`:
-
-```
-git clone https://github.com/anthonymtru/steam-review-bombs
-cd steam-review-bombs
-git clone https://github.com/anthonymtru/steam-review-bomb-predictions predict
-cd predict
-```
-
+Needs [uv](https://docs.astral.sh/uv/). Everything runs from this repository alone.
 On Windows, if the folder path is long, first set `UV_PROJECT_ENVIRONMENT` to a short folder. Then:
 
 ```
@@ -145,11 +136,14 @@ ant auth login   # or set ANTHROPIC_API_KEY, ant CLI: https://platform.claude.co
 uv run python src/07_look_back.py          # number of calls and cost, sends nothing
 uv run python src/07_look_back.py --send   # asks first, then sends; safe to stop and run again
 uv run python src/08_score_full_run.py back
-uv run python src/08_score_full_run.py forward   # January 2028, after re-running the study's steps 1 and 2
+uv run python src/08_score_full_run.py forward   # January 2028, with fresh study data
 ```
 
 With neither a sign-in nor a key set, `07_look_back.py --send` asks for a key, hides it while you paste and never saves it.
 `src/09_look_forward.py` built the 2027 reading tasks and froze the answers.
+
+`data/study/` holds three files copied from the [original study](https://github.com/anthonymtru/steam-review-bombs): its games, the bombs it
+found and monthly review counts. To score 2027, re-run that study's steps 1 and 2 in January 2028 and copy the new versions here.
 
 The pilot and look-forward runs were done inside Claude Code; the pilot's answers are in `data/verdicts/`. Steam's store text is not
 included (`data/raw/` is ignored).

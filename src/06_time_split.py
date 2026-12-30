@@ -4,7 +4,7 @@ import importlib
 import numpy as np
 import pandas as pd
 from sklearn.metrics import brier_score_loss, roc_auc_score
-from pages import DATA, FEATURES, REPO, table
+from pages import DATA, FEATURES, STUDY, table
 from sklearn.model_selection import StratifiedGroupKFold
 model = importlib.import_module("03_baselines").model
 
@@ -22,7 +22,7 @@ def unseen(df, cols, repeats=10):
 if __name__ == "__main__":
     CUT = pd.Timestamp("2025-08-01")
     df, _ = table()
-    bombs = pd.read_csv(REPO / "data/processed/bombs.csv", parse_dates=["month"])
+    bombs = pd.read_csv(STUDY / "bombs.csv", parse_dates=["month"])
     df = df[df.released <= CUT - pd.DateOffset(months=3)].copy()          # out long enough to be bombable
     df["before"] = df.index.isin(bombs[bombs.month < CUT].appid).astype(int)
     df["after"] = df.index.isin(bombs[bombs.month >= CUT].appid).astype(int)

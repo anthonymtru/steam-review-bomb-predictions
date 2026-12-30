@@ -9,7 +9,7 @@ import importlib, re, sys
 import numpy as np
 import pandas as pd
 from scipy.stats import rankdata, spearmanr
-from pages import DATA, FEATURES, REPO, table
+from pages import DATA, FEATURES, STUDY, table
 from views import READERS
 unseen = importlib.import_module("06_time_split").unseen
 PERSONAS, BOOT = READERS[:3], 2000
@@ -60,7 +60,7 @@ def back():
     start = pd.Timestamp("2025-08-01")
     df, _ = table()
     df = df[df.released <= start - pd.DateOffset(months=3)].copy()
-    bombs = pd.read_csv(REPO / "data/processed/bombs.csv", parse_dates=["month"])
+    bombs = pd.read_csv(STUDY / "bombs.csv", parse_dates=["month"])
     df["before"] = df.index.isin(bombs[bombs.month < start].appid).astype(int)
     y = df.index.isin(bombs[(bombs.month >= start) & (bombs.month < "2027-01-01")].appid).astype(int)
     ans = pd.read_csv(DATA / "look_back_answers.csv", keep_default_na=False)
@@ -84,10 +84,10 @@ def back():
 
 
 def forward():
-    bombs = pd.read_csv(REPO / "data/processed/bombs.csv", parse_dates=["month"])
-    hist = pd.read_csv(REPO / "data/processed/reviews_history.csv", parse_dates=["date"])
+    bombs = pd.read_csv(STUDY / "bombs.csv", parse_dates=["month"])
+    hist = pd.read_csv(STUDY / "reviews_history.csv", parse_dates=["date"])
     if hist.date.max() < pd.Timestamp("2027-12-31"):
-        raise SystemExit(f"Too early: the study's data stops at {hist.date.max():%d %B %Y}. Re-run its steps 1 and 2 in January 2028.")
+        raise SystemExit(f"Too early: the study's data stops at {hist.date.max():%d %B %Y}. In January 2028, re-run its steps 1 and 2 and copy the new files into data/study.")
     f = pd.read_csv(DATA / "look_forward_2027.csv", keep_default_na=False).set_index("appid")
     y = f.index.isin(bombs[(bombs.month >= "2027-01-01") & (bombs.month < "2028-01-01")].appid).astype(int)
     P = f[PERSONAS].copy()

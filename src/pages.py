@@ -6,9 +6,9 @@ import numpy as np
 import pandas as pd
 
 HERE = Path(__file__).resolve().parent.parent
-REPO = HERE.parent
 RAW = HERE / "data" / "raw" / "appdetails"
 DATA = HERE / "data"
+STUDY = DATA / "study"                             # copied from the original study
 STUDY_END = pd.Timestamp("2026-12-01")
 
 FEATURES = ["price", "free", "dlc", "iap", "online_only", "multiplayer", "account", "drm_or_anticheat",
@@ -64,9 +64,9 @@ def owner_groups(raw):
 def table():
     """One row per game: label, matching variables, model features."""
     raw = load_raw()
-    games = pd.read_csv(REPO / "data/processed/games.csv").set_index("appid")
-    bombs = pd.read_csv(REPO / "data/processed/bombs.csv", parse_dates=["month"])
-    hist = pd.read_csv(REPO / "data/processed/reviews_history.csv", parse_dates=["date"])
+    games = pd.read_csv(STUDY / "games.csv").set_index("appid")
+    bombs = pd.read_csv(STUDY / "bombs.csv", parse_dates=["month"])
+    hist = pd.read_csv(STUDY / "reviews_history.csv", parse_dates=["date"])
     first = hist[(hist.up + hist.down) > 0].groupby("appid").date.min()
     group = owner_groups(raw)
     main = {a: (companies(d) or companies(d, "developers") or [str(a)])[0] for a, d in raw.items()}
