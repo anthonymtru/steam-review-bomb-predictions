@@ -1,0 +1,5 @@
+method,auc,auc_low,auc_high,brier,brier_low,brier_high,mean_chance
+casual,0.818,0.642,0.958,0.119,0.1,0.14,0.161
+mid,0.858,0.702,0.973,0.111,0.093,0.13,0.148
+extensive,0.856,0.698,0.971,0.109,0.091,0.129,0.165
+three averaged,0.849,0.689,0.973,0.113,0.095,0.131,0.158

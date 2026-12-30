@@ -1,0 +1,31 @@
+id,casual,mid,extensive,three averaged,regression on page facts,always guess the base rate,AI told only the name (memory check),name,bombed,recognised,guesses
+G01,0.035,0.04,0.035,0.037,0.099,0.176,0.04,Cuphead,0,True,Cuphead
+G02,0.14,0.18,0.2,0.173,0.195,0.176,0.24,Saints Row IV: Re-Elected,1,True,Saints Row IV; Saints Row IV: Re-Elected
+G03,0.5,0.535,0.7,0.578,0.087,0.176,0.97,Rocket League,1,True,Rocket League
+G04,0.24,0.27,0.3,0.27,0.155,0.176,0.38,Company of Heroes 2,0,True,Company of Heroes 2
+G05,0.195,0.2,0.19,0.195,0.117,0.176,0.14,GUILTY GEAR -STRIVE-,1,True,Guilty Gear -Strive-
+G06,0.07,0.11,0.08,0.087,0.176,0.176,0.05,BeamNG.drive,0,True,BeamNG.drive
+G07,0.085,0.095,0.095,0.092,0.106,0.176,0.09,Overcooked! 2,0,True,Overcooked! 2
+G08,0.1,0.09,0.13,0.107,0.129,0.176,0.22,Plague Inc: Evolved,0,True,Plague Inc: Evolved
+G09,0.025,0.03,0.04,0.032,0.129,0.176,0.05,Stardew Valley,0,True,Stardew Valley
+G10,0.185,0.235,0.26,0.227,0.175,0.176,0.2,Warhammer: Vermintide 2,1,True,Warhammer: Vermintide 2
+G11,0.09,0.115,0.08,0.095,0.146,0.176,0.07,House Flipper,0,True,House Flipper
+G12,0.065,0.07,0.065,0.067,0.09,0.176,0.07,PowerWash Simulator,0,True,PowerWash Simulator
+G13,0.14,0.205,0.14,0.162,0.156,0.176,0.11,The Long Drive,1,True,The Long Drive
+G14,0.42,0.46,0.545,0.475,0.252,0.176,0.77,Hunt: Showdown 1896,1,True,Hunt: Showdown 1896
+G15,0.075,0.06,0.065,0.067,0.113,0.176,0.05,Lies of P,0,True,Lies of P
+G16,0.335,0.46,0.51,0.435,0.167,0.176,0.78,MONSTER HUNTER RISE,1,True,Monster Hunter Rise
+G17,0.04,0.035,0.045,0.04,0.072,0.176,0.04,Cookie Clicker,0,True,Cookie Clicker
+G18,0.125,0.2,0.245,0.19,0.192,0.176,0.2,Wolcen: Lords of Mayhem,1,True,Wolcen: Lords of Mayhem
+G19,0.11,0.13,0.15,0.13,0.263,0.176,0.94,Tabletop Simulator,1,True,Tabletop Simulator
+G20,0.21,0.24,0.3,0.25,0.248,0.176,0.27,Prison Architect,1,True,Prison Architect
+G21,0.23,0.245,0.325,0.267,0.09,0.176,0.85,Party Animals,1,True,Party Animals
+G22,0.125,0.16,0.12,0.135,0.093,0.176,0.14,Stormworks: Build and Rescue,1,True,Stormworks: Build and Rescue
+G23,0.04,0.045,0.055,0.047,0.14,0.176,0.04,Goat Simulator,0,True,Goat Simulator
+G24,0.16,0.14,0.17,0.157,0.161,0.176,0.09,State of Decay 2: Juggernaut Edition,0,True,State of Decay 2; State of Decay 2: Juggernaut Edition
+G25,0.11,0.11,0.115,0.112,0.073,0.176,0.08,V Rising,0,True,V Rising
+G26,0.25,0.28,0.335,0.288,0.104,0.176,0.25,Eternal Return,1,True,Eternal Return
+G27,0.155,0.15,0.16,0.155,0.184,0.176,0.08,Planet Coaster,0,True,Planet Coaster
+G28,0.435,0.55,0.64,0.542,0.115,0.176,0.78,Total War: WARHAMMER III,1,True,Total War: WARHAMMER III; Total War: Warhammer III
+G29,0.085,0.11,0.08,0.092,0.168,0.176,0.06,Dyson Sphere Program,0,True,Dyson Sphere Program
+G30,0.37,0.42,0.53,0.44,0.141,0.176,0.42,Dead by Daylight,1,True,Dead by Daylight

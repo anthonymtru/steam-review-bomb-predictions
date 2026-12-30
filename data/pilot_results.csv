@@ -1,0 +1,8 @@
+method,auc,auc_low,auc_high,brier,brier_low,brier_high,mean_chance
+casual,0.913,0.787,0.996,0.111,0.094,0.127,0.12
+mid,0.951,0.849,1.0,0.1,0.083,0.117,0.134
+extensive,0.936,0.836,1.0,0.093,0.072,0.114,0.144
+three averaged,0.942,0.836,1.0,0.101,0.082,0.119,0.132
+regression on page facts,0.64,0.427,0.827,0.14,0.13,0.149,0.135
+always guess the base rate,0.5,0.5,0.5,0.145,0.145,0.145,0.176
+AI told only the name (memory check),0.942,0.84,1.0,0.081,0.049,0.113,0.16

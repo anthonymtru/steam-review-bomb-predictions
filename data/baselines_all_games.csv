@@ -1,0 +1,6 @@
+method,auc,auc_low,auc_high,brier,brier_low,brier_high
+always guess the base rate,0.5,,,0.145,,
+age only,0.626,0.574,0.687,0.142,0.118,0.175
+page facts without age,0.558,0.478,0.634,0.146,0.119,0.181
+page facts,0.627,0.563,0.7,0.142,0.117,0.174
+review count only (not on the reviewers' page),0.612,0.541,0.68,0.14,0.113,0.175

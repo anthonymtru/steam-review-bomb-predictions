@@ -1,0 +1,4 @@
+.venv/
+__pycache__/
+# Steam's own store text and per-game downloads; src/01 recreates them
+data/raw/

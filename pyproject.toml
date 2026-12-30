@@ -1,0 +1,11 @@
+[project]
+name = "predict-review-bombs"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=2.25.0",
+    "numpy",
+    "pandas",
+    "requests",
+    "scikit-learn",
+]
